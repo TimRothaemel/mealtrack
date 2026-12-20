@@ -1,0 +1,7 @@
+# Nur die für dieses Projekt relevanten Einstellungen.
+# Vollständige Referenz: https://supabase.com/docs/guides/local-development/cli/config
+
+project_id = "mealtrack"
+
+[functions.analyze-food]
+verify_jwt = true

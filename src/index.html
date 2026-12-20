@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f5f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Mealtrack">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="Minimalistischer Kalorien- und Gewichtstracker mit Fotoanalyse.">
+  <title>Mealtrack</title>
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+
+  <!-- Externe Module ohne Build-System (siehe README, Abschnitt „Architektur“). -->
+  <script type="importmap">
+  {
+    "imports": {
+      "@supabase/supabase-js": "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm",
+      "chart.js/auto": "https://cdn.jsdelivr.net/npm/chart.js@4.4.7/auto/+esm"
+    }
+  }
+  </script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <div id="boot" class="boot" aria-hidden="true">
+    <div class="auth-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3.5a8.5 8.5 0 1 1-8.5 8.5"/><circle cx="12" cy="12" r="3" fill="currentColor" stroke="none"/></svg></div>
+  </div>
+
+  <div id="app">
+    <main class="screens">
+      <section class="screen" data-screen="home" aria-label="Home"></section>
+      <section class="screen" data-screen="history" aria-label="Verlauf"></section>
+      <section class="screen" data-screen="food" aria-label="Ernährung"></section>
+      <section class="screen" data-screen="profile" aria-label="Profil"></section>
+    </main>
+    <nav id="tabbar" class="tabbar" aria-label="Hauptnavigation" hidden></nav>
+  </div>
+
+  <div id="auth" class="auth" hidden></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <noscript>Mealtrack benötigt JavaScript.</noscript>
+</body>
+</html>
