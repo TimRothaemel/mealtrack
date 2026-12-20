@@ -1,0 +1,102 @@
+/* Design-Tokens: Light (Standard) und Dark (folgt der iOS-Systemeinstellung) */
+
+:root {
+  color-scheme: light dark;
+
+  /* Flächen */
+  --bg: #f5f5f2;
+  --surface: #ffffff;
+  --surface-2: #efefeb;
+  --surface-pressed: #e8e8e3;
+  --hairline: rgba(20, 20, 15, 0.08);
+  --overlay: rgba(10, 10, 8, 0.32);
+
+  /* Text */
+  --text: #141412;
+  --text-2: #6b6b64;
+  --text-3: #a3a39b;
+  --on-ink: #ffffff;
+
+  /* Akzente */
+  --ink: #141412;
+  --accent: #2f9e6b;
+  --accent-soft: rgba(47, 158, 107, 0.12);
+  --danger: #d6453d;
+  --danger-soft: rgba(214, 69, 61, 0.1);
+  --warn: #c98a1a;
+
+  /* Makros */
+  --protein: #4f7fe0;
+  --carbs: #e1a23a;
+  --fat: #d2607b;
+  --track: rgba(20, 20, 15, 0.07);
+
+  /* Typografie */
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 15px;
+  --fs-lg: 17px;
+  --fs-xl: 22px;
+  --fs-2xl: 28px;
+  --fs-3xl: 34px;
+  --fs-hero: 52px;
+
+  /* Abstände & Radien */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 22px;
+  --radius-sheet: 28px;
+
+  /* Safe Areas */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --tabbar-h: 58px;
+  --keyboard: 0px;
+
+  /* Bewegung */
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 280ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --surface: #141414;
+    --surface-2: #1f1f1f;
+    --surface-pressed: #262626;
+    --hairline: rgba(255, 255, 255, 0.08);
+    --overlay: rgba(0, 0, 0, 0.55);
+
+    --text: #f4f4f0;
+    --text-2: #9b9b94;
+    --text-3: #5e5e58;
+    --on-ink: #000000;
+
+    --ink: #f4f4f0;
+    --accent: #3ec486;
+    --accent-soft: rgba(62, 196, 134, 0.14);
+    --danger: #ff5f57;
+    --danger-soft: rgba(255, 95, 87, 0.14);
+
+    --protein: #6e98f0;
+    --carbs: #f0b452;
+    --fat: #e27a93;
+    --track: rgba(255, 255, 255, 0.09);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur: 1ms; }
+}
